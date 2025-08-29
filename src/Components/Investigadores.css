@@ -1,0 +1,121 @@
+.investigadores-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.investigadores-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 8px;
+  background: linear-gradient(90deg, var(--color-primario), var(--color-secundario));
+  border-radius: 3px;
+}
+
+.investigador-card {
+  position: relative;
+  border-radius: 0px;
+  overflow: hidden;
+  text-align: center;
+  padding: 20px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 1px 2px 5px rgba(9, 128, 74, 1);
+  transition: background 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+}
+
+.investigador-card:hover {
+  background: rgba(6, 92, 50, 0.8);
+  box-shadow: 1px 2px 5px rgba(6, 92, 50, 1);
+}
+
+.investigador-foto {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 2px solid #065c32;
+  object-fit: cover;
+  margin-bottom: 15px;
+  transition: transform 0.5s ease-in-out;
+}
+
+
+.investigador-hover {
+  background-color: rgba(6, 92, 50, 0.8);
+  border-radius: 0px;
+  color: white;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.investigador-hover.visible {
+  opacity: 1;
+}
+
+.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Estilos específicos para el botón */
+.investigador-hover .btn-success {
+  background-color: white;
+  color: #065c32;
+  border: 1px solid white;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.investigador-hover .btn-success:hover {
+  background-color: rgb(114, 31, 101);
+  color: white;
+  border: 1px solid rgb(114, 31, 101);
+}
+
+/* Aseguro que el texto no desborde */
+.card-title {
+  font-size: 18px;
+  margin-bottom: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.descripcion {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* Límite de líneas */
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+}

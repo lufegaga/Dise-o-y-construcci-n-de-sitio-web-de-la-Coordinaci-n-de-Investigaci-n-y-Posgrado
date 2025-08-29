@@ -1,0 +1,48 @@
+/* Contenedor principal */
+.calendario-container {
+  padding: 2rem 0;
+}
+
+.calendario-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.calendario-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 8px;
+  background: linear-gradient(90deg, var(--color-primario), var(--color-secundario));
+  border-radius: 3px;
+}
+
+/* Estilo para la imagen */
+.calendario-imagen-container {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #f8f9fa;
+  padding: 1rem;
+  margin: 0 auto;
+  max-width: 1000px;
+}
+
+.calendario-imagen {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .calendario-imagen-container {
+    padding: 0.5rem;
+  }
+}

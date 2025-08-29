@@ -1,0 +1,89 @@
+/* Contenedor principal */
+.publicaciones-container {
+  padding: 2rem 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Encabezado */
+.publicaciones-header {
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+/* Lista de publicaciones */
+.publicaciones-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Tarjeta de publicación */
+.publicacion-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 4px solid #09804a;
+}
+
+.publicacion-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenido de la publicación */
+.publicacion-content {
+  flex: 1;
+}
+
+.publicacion-titulo {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.publicacion-meta {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.publicacion-autor, .publicacion-anio {
+  display: flex;
+  align-items: center;
+}
+
+/* Acciones */
+.publicacion-acciones {
+  margin-left: 1.5rem;
+}
+
+/* Pie de página */
+.publicaciones-footer {
+  padding-top: 1.5rem;
+  border-top: 2px solid #e9ecef;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .publicacion-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .publicacion-acciones {
+    margin-left: 0;
+    margin-top: 1rem;
+    align-self: flex-end;
+  }
+  
+  .publicacion-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

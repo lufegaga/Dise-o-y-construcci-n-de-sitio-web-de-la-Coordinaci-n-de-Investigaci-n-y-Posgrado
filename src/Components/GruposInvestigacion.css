@@ -1,0 +1,125 @@
+.grupos-investigacion-container {
+  padding-bottom: 3rem;
+}
+
+.grupos-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.grupos-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 8px;
+  background: linear-gradient(90deg, var(--color-primario), var(--color-secundario));
+  border-radius: 3px;
+}
+
+/* Tarjeta principal */
+.grupo-card {
+  position: relative;
+  height: 200px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+/* Imagen de fondo */
+.grupo-imagen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+}
+
+/* Capa de degradado */
+.grupo-degradado {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(114, 31, 101, 0.9) 0%, rgba(9, 128, 74, 0.9) 100%);
+  opacity: 0.9;
+  z-index: 2;
+  transition: opacity 0.4s ease;
+}
+
+/* Contenido de la tarjeta */
+.grupo-contenido {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  text-align: center;
+  z-index: 3;
+  color: white;
+}
+
+.grupo-titulo {
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  transition: transform 0.4s ease;
+}
+
+/* Botón (inicialmente oculto) */
+.grupo-boton {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  border-width: 2px;
+  border-radius: 30px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Efectos al hacer hover */
+.grupo-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.grupo-card:hover .grupo-imagen {
+  opacity: 0.4;
+}
+
+.grupo-card:hover .grupo-degradado {
+  opacity: 1;
+}
+
+.grupo-card:hover .grupo-titulo {
+  transform: translateY(-20px);
+}
+
+.grupo-card:hover .grupo-boton {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grupo-card {
+    height: 250px;
+  }
+  
+  .grupo-titulo {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,120 @@
+/* Variables de color */
+:root {
+  --color-primario: #09804a;
+  --color-secundario: #721f65;
+  --color-fondo: #f8f9fa;
+  --color-texto: #333;
+  --color-borde: #dee2e6;
+}
+
+/* Estructura principal */
+.reglamento-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--color-texto);
+}
+
+/* Encabezado */
+.reglamento-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.reglamento-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 8px;
+  background: linear-gradient(90deg, var(--color-primario), var(--color-secundario));
+  border-radius: 3px;
+}
+
+.reglamento-titulo {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--color-primario);
+  margin-bottom: 0.5rem;
+}
+
+/* Listado de normas */
+.reglamento-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.seccion-normativa {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.seccion-normativa:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.seccion-cabecera {
+  background-color: var(--color-primario);
+  color: white;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.seccion-icono {
+  font-size: 1.5rem;
+}
+
+.seccion-titulo {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.seccion-items {
+  padding: 1.5rem;
+  margin: 0;
+  list-style: none;
+}
+
+.norma-item {
+  padding: 0.8rem 0;
+  border-bottom: 1px dashed var(--color-borde);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.norma-item:last-child {
+  border-bottom: none;
+}
+
+.norma-icono {
+  color: var(--color-primario);
+  font-size: 1.1rem;
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .reglamento-titulo {
+    font-size: 1.8rem;
+  }
+  
+  .seccion-cabecera {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}

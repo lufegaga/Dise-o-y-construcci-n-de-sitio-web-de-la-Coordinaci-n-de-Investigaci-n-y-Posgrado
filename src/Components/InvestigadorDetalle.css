@@ -1,0 +1,112 @@
+/* Estilos generales */
+.investigador-detalle {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tarjeta principal */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* Avatar del investigador */
+.investigador-avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  background-color: #09804a;
+  color: white;
+  font-size: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* Secciones */
+.section-title {
+  color: #09804a;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 0.5rem;
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+}
+
+/* Listas */
+.profile-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.profile-list li {
+  padding: 0.5rem 0;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.profile-list li:before {
+  content: "•";
+  color: #09804a;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.distinciones-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.distinciones-list li {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.distinciones-list li:hover {
+  background-color: #e8f5e9;
+  transform: translateX(5px);
+}
+
+/* Publicaciones */
+.publicaciones-box {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.publicacion-item {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  border-left: 3px solid #09804a;
+  transition: all 0.3s ease;
+}
+
+.publicacion-item:hover {
+  background-color: #e8f5e9;
+}
+
+/* Descripción */
+.descripcion-box {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .investigador-avatar {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+}
