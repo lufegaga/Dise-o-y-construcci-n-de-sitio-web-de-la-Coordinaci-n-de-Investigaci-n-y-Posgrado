@@ -2,7 +2,7 @@ import { useParams } from "react-router-dom";
 import "./InvestigadorDetalle.css";
 
 const investigadores = [
-    {
+  {
     id: "1",
     nombre: "Dr. Karina Cancino Villatoro",
     especialidad: "Software",
@@ -45,9 +45,7 @@ const investigadores = [
       "Profesor de Tiempo Completo de la Ingeniería en Sistemas Automotrices. Miembro de la Confederación Nacional de Talleres de servicio Automotriz y Similares A.C. Tutor de estudiantes de la ingeniería en Sistemas Automotrices. ",
     grupoInvestigacion: "Ingeniería Aplicada a las Organizaciones",
     sede: "CHIAPAS",
-    distincion: [
-      "Acreditación del Programa Educativo Ingeniería en Sistemas Automotrices por parte del Consejo de Acreditación de la Enseñanza de la Ingeniería, A.C  ",
-    ],
+    distincion: [],
   },
   {
     id: "4",
@@ -88,7 +86,7 @@ const investigadores = [
 ];
 
 const publicaciones = [
-    {
+  {
     idInvestigador: "1",
     items: [
       "Modelo de evaluación de objetivos educacionales para la mejora continua de programas educativos de ingeniería 2021",
@@ -129,13 +127,15 @@ const InvestigadorDetalle = () => {
   const investigador = investigadores.find((p) => p.id === id);
 
   if (!investigador) {
-    return <div className="container mt-5 text-center">
-      <h2 className="text-danger">Investigador no encontrado</h2>
-    </div>;
+    return (
+      <div className="container mt-5 text-center">
+        <h2 className="text-danger">Investigador no encontrado</h2>
+      </div>
+    );
   }
 
   const publicacionesInvestigador = publicaciones.find(
-    (p) => p.idInvestigador.toString() === id.toString()
+    (p) => p.idInvestigador.toString() === id.toString(),
   );
 
   return (
@@ -150,7 +150,9 @@ const InvestigadorDetalle = () => {
                 {investigador.nombre.charAt(0)}
               </div>
               <h2 className="mt-3 mb-1">{investigador.nombre}</h2>
-              <p className="text-success fw-bold">{investigador.especialidad}</p>
+              <p className="text-success fw-bold">
+                {investigador.especialidad}
+              </p>
               <p className="text-muted">
                 <i className="bi bi-geo-alt-fill me-2"></i>
                 {investigador.ubicacion}
@@ -162,7 +164,10 @@ const InvestigadorDetalle = () => {
                 <i className="bi bi-envelope me-2"></i>Contacto
               </h5>
               <p className="mb-4">
-                <a href={`mailto:${investigador.email}`} className="text-decoration-none">
+                <a
+                  href={`mailto:${investigador.email}`}
+                  className="text-decoration-none"
+                >
                   {investigador.email}
                 </a>
               </p>
@@ -196,14 +201,21 @@ const InvestigadorDetalle = () => {
               </div>
 
               <h3 className="mt-5 mb-4 text-success">Distinciones y Premios</h3>
-              <ul className="distinciones-list fw-light">
-                {investigador.distincion.map((distincion, index) => (
-                  <li key={index}>
-                    <i className="bi bi-award-fill text-warning me-2"></i>
-                    {distincion}
-                  </li>
-                ))}
-              </ul>
+              {investigador ? (
+                <ul className="distinciones-list fw-light">
+                  {investigador.distincion.map((distincion, index) => (
+                    <li key={index}>
+                      <i className="bi bi-award-fill text-warning me-2"></i>
+                      {distincion}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <div className="alert alert-info">
+                  No hay premios y/o distinciones registradas para este
+                  investigador.
+                </div>
+              )}
 
               <h3 className="mt-5 mb-4 text-success">Publicaciones</h3>
               {publicacionesInvestigador ? (

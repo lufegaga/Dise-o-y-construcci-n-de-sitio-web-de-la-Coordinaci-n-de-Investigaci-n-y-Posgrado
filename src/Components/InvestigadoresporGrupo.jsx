@@ -1,6 +1,6 @@
 import { useParams, Link } from "react-router-dom";
 import { useState } from "react";
-import "./Investigadores.css"; // Usamos el mismo CSS
+import "./Investigadores.css";
 
 const investigadores = [
   {

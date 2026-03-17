@@ -10,10 +10,6 @@ import Reglamento from "./Components/Reglamento";
 import Calendario from "./Components/Calendario";
 import ProgramasAcademicos from "./Components/ProgramasAcademicos";
 
-//const MaestriaIngenieria = () => <h2>Maestría en Ingeniería</h2>;
-//const ProgramasAcademicos = () => <h2>Programas Académicos</h2>;
-//const Calendario = () => <h2>Calendario Escolar</h2>;
-//const Reglamento = () => <h2>Reglamento</h2>;
 
 function App() {
   return (
